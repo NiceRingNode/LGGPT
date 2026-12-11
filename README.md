@@ -168,5 +168,5 @@ Peirong Zhang: eeprzhang@mail.scut.edu.cn
 
 ## <div align="center">:bookmark_tabs:Copyright</div>
 
-Copyright 2025, Deep Learning and Vision Computing (DLVC) Lab, South China China University of Technology. [http://www.dlvc-lab.net](http://www.dlvc-lab.net/).
+Copyright 2025-2027, Deep Learning and Vision Computing (DLVC) Lab, South China China University of Technology. [http://www.dlvc-lab.net](http://www.dlvc-lab.net/).
 
